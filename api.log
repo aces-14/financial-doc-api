@@ -1,0 +1,16 @@
+2026-04-30 14:25:34,283 - main - INFO - Request started: GET /docs
+2026-04-30 14:25:34,285 - main - INFO - Request completed: GET /docs - Status: 200 - Duration: 0.002s
+2026-04-30 14:25:34,684 - main - INFO - Request started: GET /openapi.json
+2026-04-30 14:25:34,759 - main - INFO - Request completed: GET /openapi.json - Status: 200 - Duration: 0.075s
+2026-04-30 14:26:56,792 - main - INFO - Request started: POST /analyze-protected
+2026-04-30 14:26:56,798 - main - INFO - Analyze-protected endpoint called with file: MayaEasyCredit_SoA_fbd1e5635de74cc69b2914e390d86c32_2026APR.pdf
+2026-04-30 14:26:56,961 - pikepdf._core - INFO - pikepdf C++ to Python logger bridge initialized
+2026-04-30 14:26:57,038 - main - WARNING - Incorrect password provided.
+2026-04-30 14:26:57,039 - main - INFO - Request completed: POST /analyze-protected - Status: 401 - Duration: 0.248s
+2026-04-30 14:27:47,035 - main - INFO - Request started: POST /analyze-protected
+2026-04-30 14:27:47,038 - main - INFO - Analyze-protected endpoint called with file: MayaSavings_SoA_cc5a732b6dd947e39740acf35c0102bf_2026MAR.pdf
+2026-04-30 14:27:47,042 - main - INFO - PDF decrypted successfully.
+2026-04-30 14:27:47,347 - main - INFO - Detected bank: Unknown Bank, transactions found: 2
+2026-04-30 14:27:47,348 - main - INFO - Transaction categorization complete.
+2026-04-30 14:27:47,349 - main - INFO - Anomaly detection complete. Found: 0
+2026-04-30 14:27:47,353 - main - INFO - Request completed: POST /analyze-protected - Status: 200 - Duration: 0.319s
